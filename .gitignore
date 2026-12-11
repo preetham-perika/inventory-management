@@ -1,0 +1,6 @@
+backend/inventory-service/target/
+backend/inventory-service/data/
+frontend/node_modules/
+frontend/dist/
+.idea/
+*.log
